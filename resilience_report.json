@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-12-25T20:57:57.997508",
+  "success_rate": 75.0,
+  "avg_duration": 0.46900062625007877,
+  "total_retries": 2,
+  "total_dlq_errors": 2,
+  "total_chaos_experiments": 12,
+  "detailed_metrics": [
+    {
+      "timestamp": "2026-12-25T20:53:57.741998",
+      "iteration": 1,
+      "pipeline_success": true,
+      "pipeline_duration": 0.6243430509998689,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 0
+    },
+    {
+      "timestamp": "2026-12-25T20:54:26.929466",
+      "iteration": 2,
+      "pipeline_success": true,
+      "pipeline_duration": 0.017715127999963443,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 2
+    },
+    {
+      "timestamp": "2026-12-25T20:54:56.941020",
+      "iteration": 3,
+      "pipeline_success": false,
+      "pipeline_duration": 0.024143293000179256,
+      "retry_count": 0,
+      "dlq_errors": 1,
+      "chaos_experiments": 3
+    },
+    {
+      "timestamp": "2026-12-25T20:55:26.941389",
+      "iteration": 4,
+      "pipeline_success": true,
+      "pipeline_duration": 0.027936727999986033,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 5
+    },
+    {
+      "timestamp": "2026-12-25T20:55:56.924194",
+      "iteration": 5,
+      "pipeline_success": true,
+      "pipeline_duration": 0.014053612000225257,
+      "retry_count": 0,
+      "dlq_errors": null,
+      "chaos_experiments": 6
+    },
+    {
+      "timestamp": "2026-12-25T20:56:26.935043",
+      "iteration": 6,
+      "pipeline_success": true,
+      "pipeline_duration": 0.023048385000038252,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 8
+    },
+    {
+      "timestamp": "2026-12-25T20:56:59.921524",
+      "iteration": 7,
+      "pipeline_success": false,
+      "pipeline_duration": 3.007998838000276,
+      "retry_count": 2,
+      "dlq_errors": 1,
+      "chaos_experiments": 9
+    },
+    {
+      "timestamp": "2026-12-25T20:57:26.923966",
+      "iteration": 8,
+      "pipeline_success": true,
+      "pipeline_duration": 0.012765975000093022,
+      "retry_count": 0,
+      "dlq_errors": 0,
+      "chaos_experiments": 11
+    }
+  ]
+}

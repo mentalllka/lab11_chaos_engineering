@@ -1,0 +1,124 @@
+{
+  "timestamp": "2026-12-25T20:57:56.915854",
+  "total_experiments": 12,
+  "successful_experiments": 12,
+  "success_rate": 100.0,
+  "statistics": {
+    "data_corruption": {
+      "count": 2,
+      "successful": 2,
+      "mean_seconds": 4.0009999999999994,
+      "success_rate": 100.0
+    },
+    "high_cpu_load": {
+      "count": 2,
+      "successful": 2,
+      "mean_seconds": 4.02205,
+      "success_rate": 100.0
+    },
+    "memory_pressure": {
+      "count": 2,
+      "successful": 2,
+      "mean_seconds": 4.0594,
+      "success_rate": 100.0
+    },
+    "network_latency": {
+      "count": 2,
+      "successful": 2,
+      "mean_seconds": 4.00035,
+      "success_rate": 100.0
+    },
+    "service_failure": {
+      "count": 4,
+      "successful": 4,
+      "mean_seconds": 4.0001750000000005,
+      "success_rate": 100.0
+    }
+  },
+  "experiment_details": [
+    {
+      "timestamp": "2026-12-25T20:54:00.659492",
+      "type": "network_latency",
+      "description": "200 ms",
+      "duration": 4.0002,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:54:20.659814",
+      "type": "service_failure",
+      "description": "s3",
+      "duration": 4.0002,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:54:40.659702",
+      "type": "service_failure",
+      "description": "sqs",
+      "duration": 4.0002,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:55:00.659826",
+      "type": "data_corruption",
+      "description": "p=0.3",
+      "duration": 4.0003,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:55:20.691365",
+      "type": "high_cpu_load",
+      "description": "target 50% of one core",
+      "duration": 4.0314,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:55:40.706095",
+      "type": "memory_pressure",
+      "description": "+32 MiB, RSS 205 MiB",
+      "duration": 4.0466,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:56:00.659669",
+      "type": "service_failure",
+      "description": "sqs",
+      "duration": 4.0002,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:56:20.731910",
+      "type": "memory_pressure",
+      "description": "+32 MiB, RSS 205 MiB",
+      "duration": 4.0722,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:56:40.672210",
+      "type": "high_cpu_load",
+      "description": "target 50% of one core",
+      "duration": 4.0127,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:57:00.659542",
+      "type": "service_failure",
+      "description": "s3",
+      "duration": 4.0001,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:57:20.660391",
+      "type": "network_latency",
+      "description": "200 ms",
+      "duration": 4.0005,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:57:40.661443",
+      "type": "data_corruption",
+      "description": "p=0.3",
+      "duration": 4.0017,
+      "success": true
+    }
+  ]
+}
